@@ -1,0 +1,11 @@
+{
+  "name": "todo-cli",
+  "version": "1.0.0",
+  "type": "module",
+  "bin": {
+    "todo": "./src/cli.ts"
+  },
+  "dependencies": {
+    "superjson": "^2.2.2"
+  }
+}
